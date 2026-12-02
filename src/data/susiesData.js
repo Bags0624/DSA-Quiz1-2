@@ -1,14 +1,9 @@
-// Once you add food images to src/assets/, import them here and assign them to `image`:
-// import tibokTibokImg from '../assets/tibok-tibok.jpg';
-// import pampangoMochiImg from '../assets/mochi.jpg';
-// import sapinSapinImg from '../assets/sapin-sapin.jpg';
-// import pancitLuglugImg from '../assets/pancit-luglug.jpg';
-// import fiestaBilaoImg from '../assets/bilao.jpg';
-// import pastillasImg from '../assets/pastillas.jpg';
-
 import tibokTibokImg from '../assets/Tiboktibok.jpg';
 import pampangoMochiImg from '../assets/Mochi.jpg';
 import sapinSapinImg from '../assets/sapin-sapin.jpg'
+import pancitLuglugImg from '../assets/Pancit.jpg';
+import fiestaBilaoImg from '../assets/Bilao.jpg';
+import pastillasImg from '../assets/Pastillas.jpg';
 
 export const brandInfo = {
   name: "Susie's Cuisine",
@@ -88,7 +83,7 @@ export const menuItems = [
     price: 680,
     servingSize: 'Medium Bilao (8–10 pax)',
     isBestseller: true,
-    image: null,
+    image: pancitLuglugImg,
     description:
       'Thick noodles coated in savory sauce with chicharon, tinapa flakes, and egg.',
   },
@@ -99,7 +94,7 @@ export const menuItems = [
     price: 850,
     servingSize: '16-inch Bilao (12–15 pax)',
     isBestseller: false,
-    image: null,
+    image: fiestaBilaoImg,
     description:
       'Assorted kakanin platter ideal for birthdays, meetings, and fiestas.',
   },
@@ -110,7 +105,7 @@ export const menuItems = [
     price: 150,
     servingSize: 'Pack of 20 pcs',
     isBestseller: false,
-    image: null,
+    image: pastillasImg,
     description:
       'Sweet, soft milk candies packed for easy travel and pasalubong.',
   },
